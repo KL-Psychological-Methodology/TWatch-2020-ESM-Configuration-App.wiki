@@ -13,7 +13,7 @@ Below the study name are two checkboxes corresponding to the following questionn
 | **active** | Whether or not the questionnaire is active or not. Inactive questionnaires are ignored by the device. This can be used to when you have a pool of common questionnaires for which you just want to deactivate certain questionnaires for a specific study without completely deleting the configuration. <br />Please note that inactive questionnaires still have to temporarily be parsed by the device each time it accesses the configuration, so having too many inactive questionnaires might cause slight slowdowns. |
 | **event** | Used for event-scheduled questionnaires. If active, the questionnaire will be displayed in a list where it can be selected by the participant at any time. |
 
-Below the top panel are three tabs, one for the configuration of items, one for setting notification times, and one for randomizing the order of groups of questions. See the corresponding wiki entries for information on the configuration of items and notification times (coming soon).
+Below the top panel are three tabs, one for the configuration of items, one for setting notification times, and one for randomizing the order of groups of questions. See the corresponding wiki entries for information on the [configuration of items](https://github.com/KL-Psychological-Methodology/TWatch-2020-ESM-Configuration-App/wiki/Configuring-Items) and [notification times](https://github.com/KL-Psychological-Methodology/TWatch-2020-ESM-Configuration-App/wiki/Configuring-Notification-Times).
 
 ## Random Groups
 
